@@ -1,0 +1,7 @@
+Java is a programming language.
+I am learning Java.
+
+Java is useful for backend development.
+File Metadata Analyser is my project.
+
+I am practicing Java and SQL.
